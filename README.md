@@ -5,7 +5,7 @@ The workflow spans raw data download → alignment → spike-in normalization �
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 project_root/
@@ -24,7 +24,7 @@ project_root/
 
 ---
 
-## 🚀 Pipeline Overview
+## Pipeline Overview
 
 ### 1. Obtain FASTQ Files
 - Download raw data from NCBI SRA using **fasterq-dump** (SRA Toolkit).
@@ -116,7 +116,7 @@ Outputs: `03_output/04_splicingCounts/`
 
 ---
 
-## 📝 Additional Notes
+## Additional Notes
 - Adjust SLURM resources (time, memory, CPUs) per cluster specs.
 - All paths in scripts are relative to project root; modify as needed.
 - Keep separate conda environments to avoid dependency conflicts.
@@ -125,8 +125,8 @@ Outputs: `03_output/04_splicingCounts/`
 
 ---
 
-## 📖 References
-- Reim dataset (original study)
+## References
+- [Reim et al. 2020 dataset](https://pubmed.ncbi.nlm.nih.gov/32941642/) (original study)
 - [DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
 - [HISAT2](https://daehwankimlab.github.io/hisat2/)
 - [fastp](https://github.com/OpenGene/fastp)
